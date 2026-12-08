@@ -49,7 +49,8 @@ require("lazy").setup({
 			},
 		},
 		{ "nvim-lua/plenary.nvim" },
-		{ "OXY2DEV/markview.nvim" }
+		{ "OXY2DEV/markview.nvim" },
+		{ "sindrets/diffview.nvim" }
 	},
 
 	-- automatically check for plugin updates

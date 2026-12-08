@@ -29,7 +29,7 @@ vim.keymap.set("n", "<C-n>", "<CMD>Neotree focus reveal toggle=true<CR>",
 	{ desc = "Open Neo Tree", noremap = true, silent = true }
 )
 
-vim.keymap.set("n", "<M-v>", "<CMD>ToggleTerm size=70 direction=vertical<CR>", 
+vim.keymap.set("n", "<M-v>", "<CMD>ToggleTerm size=50 direction=vertical<CR>", 
 	{ desc = "Open Vertical Terminal", noremap = true, silent = true }
 )
 vim.keymap.set("n", "<M-h>", "<CMD>ToggleTerm size=10 direction=horizontal<CR>", 
@@ -64,6 +64,13 @@ vim.keymap.set("n", "<Tab>", "<CMD>BufferNext<CR>",
 )
 vim.keymap.set("n", "<leader>x", "<CMD>BufferClose<CR>", 
 	{ desc = "Close current buffer", noremap = true, silent = true }
+)
+
+vim.keymap.set("n", "<leader>do", "<CMD>DiffviewOpen<CR>",
+	{ desc = "Open git diff", noremap = true, silent = true }
+)
+vim.keymap.set("n", "<leader>dc", "<CMD>DiffviewClose<CR>",
+	{ desc = "Close git diff", noremap = true, silent = true }
 )
 
 vim.opt.mouse = "a"

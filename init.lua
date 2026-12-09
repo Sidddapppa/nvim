@@ -69,6 +69,9 @@ vim.keymap.set("n", "<leader>x", "<CMD>BufferClose<CR>",
 vim.keymap.set("n", "<leader>do", "<CMD>DiffviewOpen<CR>",
 	{ desc = "Open git diff", noremap = true, silent = true }
 )
+vim.keymap.set("n", "<leader>dm", "<CMD>DiffviewOpen origin/main...HEAD<CR>",
+	{ desc = "Open git diff", noremap = true, silent = true }
+)
 vim.keymap.set("n", "<leader>dc", "<CMD>DiffviewClose<CR>",
 	{ desc = "Close git diff", noremap = true, silent = true }
 )
